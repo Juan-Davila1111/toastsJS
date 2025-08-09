@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1c1b20;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+.container{
+    width: 90%;
+    max-width: 1000px;
+    margin: 80px auto;
+}
+
+.hero .tittle{
+    font-weight: 800;
+    font-size: 100px;
+    margin-bottom: 40px;
+}
+
+.container-buttons{
+    display: flex;
+    gap: 20px;
+}
+
